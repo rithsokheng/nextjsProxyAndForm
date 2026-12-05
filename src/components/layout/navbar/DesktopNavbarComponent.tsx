@@ -26,6 +26,7 @@ export default function DesktopNavbarComponent() {
           alt={"logo"}
           width={200}
           height={200}
+          style={{ width: "auto" }}
         />
 
       </a>

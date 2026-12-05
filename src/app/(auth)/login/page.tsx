@@ -1,11 +1,7 @@
+import LoginForm from "@/components/form/auth/LoginForm";
 
-
-import React from 'react'
-
-export default function page() {
-  return (
-    <div>
-        Login
-    </div>
-  )
-}
+export default function LoginPage(){
+    return <h1>
+        <LoginForm/>
+    </h1>
+} 

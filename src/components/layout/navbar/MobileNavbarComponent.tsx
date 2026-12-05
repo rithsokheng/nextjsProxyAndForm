@@ -30,6 +30,7 @@ export default function MobileNavbarComponent() {
             src={"https://cdn.shadcnblocks.com/shadcnblocks/images/logo/shadcnblocks-logo.svg"}
             className="max-h-8 dark:invert"
             alt={"logo"}
+            style={{ width: "auto" }}
           />
         </a>
         <Sheet>
@@ -46,6 +47,7 @@ export default function MobileNavbarComponent() {
                     }
                     className="max-h-8 dark:invert"
                     alt={"logo"}
+                    style={{ width: "auto" }}
                   />
                 </a>
               </SheetTitle>
